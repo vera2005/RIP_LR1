@@ -1,0 +1,13 @@
+D:\3 курс\3_Parasha_Prioga\Proekt\rip-2025-project-foreverrip\backend\src\main\java\com\example\foreverrip\BookstoreApplication.java
+D:\3 курс\3_Parasha_Prioga\Proekt\rip-2025-project-foreverrip\backend\src\main\java\com\example\foreverrip\controllers\BookController.java
+D:\3 курс\3_Parasha_Prioga\Proekt\rip-2025-project-foreverrip\backend\src\main\java\com\example\foreverrip\controllers\CartController.java
+D:\3 курс\3_Parasha_Prioga\Proekt\rip-2025-project-foreverrip\backend\src\main\java\com\example\foreverrip\controllers\CategoryController.java
+D:\3 курс\3_Parasha_Prioga\Proekt\rip-2025-project-foreverrip\backend\src\main\java\com\example\foreverrip\controllers\HomeController.java
+D:\3 курс\3_Parasha_Prioga\Proekt\rip-2025-project-foreverrip\backend\src\main\java\com\example\foreverrip\controllers\UserController.java
+D:\3 курс\3_Parasha_Prioga\Proekt\rip-2025-project-foreverrip\backend\src\main\java\com\example\foreverrip\entities\Book.java
+D:\3 курс\3_Parasha_Prioga\Proekt\rip-2025-project-foreverrip\backend\src\main\java\com\example\foreverrip\entities\Category.java
+D:\3 курс\3_Parasha_Prioga\Proekt\rip-2025-project-foreverrip\backend\src\main\java\com\example\foreverrip\entities\User.java
+D:\3 курс\3_Parasha_Prioga\Proekt\rip-2025-project-foreverrip\backend\src\main\java\com\example\foreverrip\exceptions\GlobalExceptionHandler.java
+D:\3 курс\3_Parasha_Prioga\Proekt\rip-2025-project-foreverrip\backend\src\main\java\com\example\foreverrip\repositories\BookRepository.java
+D:\3 курс\3_Parasha_Prioga\Proekt\rip-2025-project-foreverrip\backend\src\main\java\com\example\foreverrip\repositories\CategoryRepository.java
+D:\3 курс\3_Parasha_Prioga\Proekt\rip-2025-project-foreverrip\backend\src\main\java\com\example\foreverrip\repositories\UserRepository.java

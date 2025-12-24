@@ -1,0 +1,15 @@
+com\example\bookstore\controllers\UserController.class
+com\example\bookstore\models\Category.class
+com\example\bookstore\repositories\BookRepository.class
+com\example\bookstore\controllers\BookController.class
+com\example\bookstore\controllers\CartController$CartItem.class
+com\example\bookstore\repositories\CategoryRepository.class
+com\example\bookstore\repositories\UserRepository.class
+com\example\bookstore\models\Book.class
+com\example\bookstore\BookstoreApplication.class
+com\example\bookstore\models\User.class
+com\example\foreverrip\controllers\GlobalExceptionHandler.class
+com\example\bookstore\controllers\HomeController.class
+com\example\bookstore\controllers\HomeController$1.class
+com\example\bookstore\controllers\CartController.class
+com\example\bookstore\controllers\CategoryController.class
